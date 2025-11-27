@@ -1,0 +1,39 @@
+============================================================
+SEMANTIC COMPARISON RESULTS 10% spelling mistakes
+============================================================
+Total pairs compared: 15
+Average semantic similarity: 0.9612
+Min similarity: 0.8878
+Max similarity: 0.9991
+
+============================================================
+SEMANTIC COMPARISON RESULTS 20% spelling mistakes
+============================================================
+Total pairs compared: 15
+Average semantic similarity: 0.9757
+Min similarity: 0.9147
+Max similarity: 0.9991
+
+============================================================
+SEMANTIC COMPARISON RESULTS 30% spelling mistakes
+============================================================
+Total pairs compared: 15
+Average semantic similarity: 0.9680
+Min similarity: 0.9194
+Max similarity: 0.9991
+
+============================================================
+SEMANTIC COMPARISON RESULTS - 40% spelling mistakes
+============================================================
+Total pairs compared: 15
+Average semantic similarity: 0.9577
+Min similarity: 0.8466
+Max similarity: 1.0000
+
+============================================================
+SEMANTIC COMPARISON RESULTS - 50% spelling mistakes
+============================================================
+Total pairs compared: 15
+Average semantic similarity: 0.9596
+Min similarity: 0.8052
+Max similarity: 0.9983
